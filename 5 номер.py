@@ -21,7 +21,7 @@ class Stack:
 
     def peek(self):
         if not self.items:
-            raise IndexError("пусток стек")
+            raise IndexError("пустой стек")
         return self.items[-1]
 
     def pop(self):
